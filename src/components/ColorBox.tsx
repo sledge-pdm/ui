@@ -1,5 +1,5 @@
-import { colorMatch, hexToRGBA, hexWithSharpToRGBA, RGBAToHex, type RGBA } from '@sledge-pdm/core';
 import { createMemo, Show, type Accessor, type Component } from 'solid-js';
+import { colorMatch, hexToRGBA, hexWithSharpToRGBA, RGBAToHex, type RGBA } from '../color/RGBA';
 import '../styles/ColorBox.css';
 
 interface ColorBoxProps {

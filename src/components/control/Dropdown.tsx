@@ -1,8 +1,8 @@
-import { clsx } from '@sledge-pdm/core';
 import { createEffect, createMemo, createSignal, type JSX, onCleanup, onMount, Show } from 'solid-js';
 import { Portal } from 'solid-js/web';
 import '../../styles/Dropdown.css';
 import { fonts } from '../../theme/fonts';
+import { clsx } from '../../utils/clsx';
 import { MenuList, type MenuListAppearance, type MenuListOption } from '../MenuList';
 
 const menuDirection = {

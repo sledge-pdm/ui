@@ -1,5 +1,5 @@
-import { RGBAToHex, type RGBA } from '@sledge-pdm/core';
 import { describe, expect, it, vi } from 'vitest';
+import { RGBAToHex, type RGBA } from '../../src/color/RGBA';
 import { applyBuiltinTheme, applyTheme, applyUserTheme, getBuiltinThemeVars, type UserTheme } from '../../src/theme/Theme';
 import { getCSSProperty } from '../../src/theme/vars';
 import { mockMatchMedia, setupThemeTest } from './setup';

@@ -1,6 +1,6 @@
-import { clsx } from '@sledge-pdm/core';
 import { type Component, type JSX, splitProps } from 'solid-js';
 import '../styles/Icon.css';
+import { clsx } from '../utils/clsx';
 
 interface IconProps extends JSX.HTMLAttributes<HTMLDivElement> {
   /** 透明背景 + 白(255,255,255) で描いた αマスク PNG */

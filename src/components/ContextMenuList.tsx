@@ -1,7 +1,7 @@
-import type { Vec2 } from '@sledge-pdm/core';
 import { createEffect, createSignal, onMount, type Component } from 'solid-js';
 import { Portal } from 'solid-js/web';
 import '../styles/ContextMenuList.css';
+import type { Vec2 } from '../types';
 import { MenuList, type MenuListAppearance, type MenuListOption } from './MenuList';
 
 interface Props {

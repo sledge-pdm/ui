@@ -1,7 +1,7 @@
-import { clsx } from '@sledge-pdm/core';
 import { type Component, For, type JSX, onCleanup, onMount, Show } from 'solid-js';
 import '../styles/MenuList.css';
 import { color } from '../theme/vars';
+import { clsx } from '../utils/clsx';
 import Icon from './Icon';
 import Nothing from './Nothing';
 

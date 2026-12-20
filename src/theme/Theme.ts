@@ -1,4 +1,4 @@
-import { RGBAToHex, colorMatch, hexToRGBA, hexWithSharpToRGBA, type RGBA } from '@sledge-pdm/core';
+import { RGBAToHex, colorMatch, hexToRGBA, hexWithSharpToRGBA, type RGBA } from '../color/RGBA';
 import { getCSSProperty, setCSSProperty } from './vars';
 
 export type Theme = 'os' | 'light' | 'dark' | 'dark-gy-flip' | 'black';

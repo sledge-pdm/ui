@@ -9,7 +9,6 @@
     "./global.css": "./src/theme/global.css"
   },
   "dependencies": {
-    "@sledge-pdm/core": "^1.2.8",
     "solid-js": "^1.9.15"
   },
   "devDependencies": {
@@ -37,9 +36,5 @@
     "format": "pnpm prettier",
     "test": "pnpm vitest",
     "tsc": "pnpm exec tsc --noEmit --skipLibCheck"
-  },
-  "publishConfig": {
-    "access": "public",
-    "registry": "https://npm.pkg.github.com/"
   }
 }
