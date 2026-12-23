@@ -11,15 +11,18 @@
   display: flex;
   align-items: center;
   justify-content: center;
+  box-sizing: border-box;
   cursor: pointer;
 }
 
-.color-box-cursor {
-  margin: 0;
-  padding: 0;
-  backdrop-filter: invert();
-  filter: grayscale() contrast(20) contrast(20);
-  pointer-events: none;
+.color-box-transparent {
+  background-color: var(--color-canvas);
+  background-image: repeating-conic-gradient(from 90deg, rgba(0, 0, 0, 0.25) 0% 25%, transparent 0% 50%);
+  background-size: 100% 100%;
+}
+
+.color-box-selected {
+  box-shadow: inset 0 0 0 1px var(--color-background);
 }
 
 .color-box-disabled-border {
