@@ -1,6 +1,6 @@
-import { clsx } from '@sledge-pdm/core';
 import { type Component } from 'solid-js';
 import '../styles/Light.css';
+import { clsx } from '../utils/clsx';
 
 interface LightProps {
   class?: string;

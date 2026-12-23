@@ -247,10 +247,10 @@
   --zindex-webgl-canvas: 300;
   --zindex-interact-area: 500;
   --zindex-canvas-overlay: 700;
-  --zindex-image-pool: 800;
-  --zindex-image-pool-image: 830;
-  --zindex-image-pool-menu: 850;
-  --zindex-image-pool-control: 880;
+  --zindex-canvas-images: 800;
+  --zindex-canvas-image: 830;
+  --zindex-canvas-image-menu: 850;
+  --zindex-canvas-image-control: 880;
   --zindex-selection-menu: 900;
   --zindex-canvas-resize-frame: 950;
   --zindex-canvas-error-overlay: 999;

@@ -1,3 +1,4 @@
+export * from './src/color/RGBA';
 export { default as Button } from './src/components/Button';
 export { default as ColorBox } from './src/components/ColorBox';
 export { default as ContextMenuList } from './src/components/ContextMenuList';
@@ -18,7 +19,8 @@ export { default as LoadingBar, type LoadingBarProps } from './src/components/Lo
 export { MenuList, type MenuListOption } from './src/components/MenuList';
 export { default as Nothing } from './src/components/Nothing';
 export { SparkLine } from './src/components/SparkLine';
-export { type LabelMode } from './src/types';
+export { type LabelMode, type Vec2 } from './src/types';
+export { clsx } from './src/utils/clsx';
 
 // theme
 export * from './src/theme/fonts';

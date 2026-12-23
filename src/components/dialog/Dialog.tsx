@@ -1,7 +1,7 @@
-import type { Vec2 } from '@sledge-pdm/core';
 import { type Component, type JSX, createSignal, onCleanup, onMount } from 'solid-js';
 import { Portal } from 'solid-js/web';
 import '../../styles/Dialog.css';
+import type { Vec2 } from '../../types';
 import DialogContent from './DialogContent';
 
 export interface DialogProps {
